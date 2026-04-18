@@ -1,0 +1,123 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic White Sneakers",
+      "price": 85,
+      "description": "Premium leather sneakers with a minimalist design.",
+      "category": "Footwear",
+      "image": "https://via.placeholder.com/150",
+      "stock": 10
+    },
+    {
+      "id": "2",
+      "name": "Organic Cotton Tee",
+      "price": 25.5,
+      "description": "Soft, breathable cotton t-shirt in various colors.",
+      "category": "Apparel",
+      "image": "https://via.placeholder.com/150",
+      "stock": 25
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "loki@gmail.com",
+      "password": "loki123",
+      "name": "iniyan",
+      "status": "verified"
+    },
+    {
+      "id": "2",
+      "email": "iniyan@gmail.com",
+      "password": "123",
+      "name": "iniyan",
+      "status": "verified"
+    },
+    {
+      "id": "3",
+      "email": "sakthi123@gmail.com",
+      "password": "1234",
+      "name": "iniyan",
+      "status": "verified"
+    },
+    {
+      "name": "guru",
+      "email": "guru@gmail.com",
+      "password": "12345678",
+      "id": "YZs9t9g",
+      "status": "rejected"
+    },
+    {
+      "name": "saro",
+      "email": "saravanan@gmail.com",
+      "password": "12345678",
+      "id": "i5i09N9",
+      "status": "verified"
+    },
+    {
+      "name": "xmen",
+      "email": "xmen@gmail.com",
+      "password": "87654321",
+      "id": "_xnKEXe",
+      "status": "verified"
+    },
+    {
+      "name": "sabeek",
+      "email": "sabeek@gmail.com",
+      "password": "123456789",
+      "id": "WrRA6V3",
+      "status": "pending"
+    }
+  ],
+  "orders": [
+    {
+      "id": "101",
+      "userId": "1",
+      "items": [
+        {
+          "productId": "1",
+          "quantity": 1
+        }
+      ],
+      "total": 85,
+      "status": "Delivered",
+      "date": "2026-04-10"
+    }
+  ],
+  "cart": [],
+  "disputes": [
+    {
+      "id": "d1",
+      "subject": "Delayed Shipment",
+      "description": "My order #101 hasn't arrived despite being marked as delivered.",
+      "customerName": "iniyan",
+      "customerEmail": "iniyan@gmail.com",
+      "sellerName": "Premium Watches",
+      "sellerEmail": "sales@premiumwatches.com",
+      "orderId": "101",
+      "status": "open",
+      "priority": "high",
+      "date": "2026-04-10",
+      "resolution": null,
+      "resolvedBy": null,
+      "resolvedDate": null
+    },
+    {
+      "id": "d2",
+      "subject": "Wrong Item Received",
+      "description": "I received a formal watch instead of the smart watch I ordered.",
+      "customerName": "guru",
+      "customerEmail": "guru@gmail.com",
+      "sellerName": "Trendy Timepieces",
+      "sellerEmail": "support@trendytimepieces.com",
+      "orderId": "102",
+      "status": "resolved",
+      "priority": "medium",
+      "date": "2026-04-11",
+      "resolution": "Seller agreed to initiate return and send replacement via express shipping.",
+      "resolvedBy": "Administrator",
+      "resolvedDate": "2026-04-13"
+    }
+  ]
+}
